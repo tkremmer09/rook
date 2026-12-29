@@ -1,0 +1,4 @@
+*.exe
+rook
+/bin/
+/obj/
